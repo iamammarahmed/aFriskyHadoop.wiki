@@ -1,1 +1,3 @@
 Welcome to the aFriskyHadoop wiki!
+
+Here You will find some additional information regarding Hadoop2, CDH what I find while working...
